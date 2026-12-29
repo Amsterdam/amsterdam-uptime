@@ -260,16 +260,16 @@
     "url": "$SITE_URL_GEOSEARCH",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "geosearch",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.41%",
-    "uptimeDay": "99.83%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.52%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "98.61%",
     "time": 1475,
-    "timeDay": 3082,
-    "timeWeek": 3082,
-    "timeMonth": 3082,
+    "timeDay": 2680,
+    "timeWeek": 2680,
+    "timeMonth": 2680,
     "timeYear": 1486,
     "dailyMinutesDown": {
       "2026-03-24": 48,
@@ -368,7 +368,7 @@
       "2026-10-11": 68,
       "2026-10-13": 58,
       "2026-10-15": 63,
-      "2026-12-29": 2
+      "2026-12-29": 7
     }
   },
   {
